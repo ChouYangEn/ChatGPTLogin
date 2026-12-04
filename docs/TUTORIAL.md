@@ -176,7 +176,7 @@
 2. **打什麼**：
 
    ```powershell
-   python -m pip install https://github.com/ChouYangEn0401/ChatGPTLogin/releases/download/v0.2.0/chatgpt_login-0.2.0-py3-none-any.whl
+   python -m pip install https://github.com/ChouYangEn/ChatGPTLogin/releases/download/v0.2.0/chatgpt_login-0.2.0-py3-none-any.whl
    ```
 
 3. **會看到什麼**：一些下載訊息，最後一行是 `Successfully installed` 開頭，裡面有 `0.2.0`。
